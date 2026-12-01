@@ -82,6 +82,7 @@ https://www.youtube.com/watch?v=eVba98jsNVs
 - APP_C.CPP - a very very simple calculator (by generating code for the c-compiler)
 - APP_GLTF.CPP - a 3D model viewer for GLB/GLTF files, also supporting animations and skinning.
 - APP_IMG.CPP - a simple image / picture viewer.
+- APP_JSON.CPP - a simple json viewer. You need a good .ttf font to use it.
 - APP_LDIR.CPP - a simple recursive long filename dir command to look for file extensions.
 - APP_KEYS.CPP - outputs the Keyboard Scancodes of the input key.
 - APP_MP3.CPP - Let's you play MP3 files via the Sound Blaster Interface (SBEMU tested, works).
