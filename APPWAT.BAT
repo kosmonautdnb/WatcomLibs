@@ -37,6 +37,7 @@ wpp386 /mf -foapp_ldir.obj app_ldir.cpp
 wpp386 /mf -foas.obj app_scal.cpp 
 wpp386 /mf -foacsv.obj app_csv.cpp 
 wpp386 /mf -foautf8.obj app_utf8.cpp 
+wpp386 /mf -foajson.obj app_json.cpp 
 wcl.exe APP_SPPL.C
 wcl.exe APP_C.CPP
 wcl386 /mf APP_SVG.CPP GLIMPL.CPP
@@ -57,6 +58,7 @@ wlink FILE app_ldir.obj FILE d.obj FILE s.obj FILE o.obj OPTION QUIET OPTION STa
 wlink FILE as.obj FILE image.obj OPTION QUIET OPTION STack = 65536 NAME APP_SCAL.EXE
 wlink @appcsv.lnk OPTION QUIET OPTION STack = 65536 NAME APP_CSV.EXE
 wlink @apputf8.lnk OPTION QUIET OPTION STack = 65536 NAME APP_UTF8.EXE
+wlink @appjson.lnk OPTION QUIET OPTION STack = 65536 NAME APP_JSON.EXE
 @echo off
 del keys.obj
 del spk.obj
@@ -101,3 +103,4 @@ del as.obj
 del app_c.obj
 del acsv.obj
 del autf8.obj
+del ajson.obj

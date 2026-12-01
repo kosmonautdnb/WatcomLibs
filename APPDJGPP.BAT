@@ -38,6 +38,7 @@ gpp -c -O3 -oapp_ldir.obj app_ldir.cpp
 gpp -c -O3 -oapp_scal.obj app_scal.cpp
 gpp -c -O3 -oapp_csv.obj app_csv.cpp
 gpp -c -O3 -oapp_utf8.obj app_utf8.cpp
+gpp -c -O3 -oapp_json.obj app_json.cpp
 gpp -o APP_C.EXE app_c.cpp
 gpp -o APP_KEYS.EXE gl.obj keys.obj keymtrix.obj
 gpp -o APP_VID.EXE gl.obj e.obj vid.obj
@@ -58,6 +59,7 @@ gpp -o APP_LDIR.EXE s.obj d.obj o.obj app_ldir.obj
 gpp -o APP_SCAL.EXE app_scal.obj image.obj
 gpp -o APP_CSV.EXE app_csv.obj s.obj gl.obj i1.obj i2.obj o.obj
 gpp -o APP_UTF8.EXE app_utf8.obj s.obj gl.obj i1.obj i2.obj o.obj
+gpp -o APP_JSON.EXE app_json.obj s.obj gl.obj i1.obj i2.obj o.obj
 @echo off
 del keys.obj
 del spk.obj
@@ -99,3 +101,4 @@ del app_ldir.obj
 del app_scal.obj
 del app_csv.obj
 del app_utf8.obj
+del app_json.obj
