@@ -299,7 +299,7 @@ public:
   }
   
   void erase(int32_t pos, int32_t count) {
-    memcpy(data+pos,data+pos+count,length()-(pos+count));
+    int32_t s = length()-(pos+count); if (s>0) memcpy(data+pos,data+pos+count,s);
     dataLength -= count;
   }
   
