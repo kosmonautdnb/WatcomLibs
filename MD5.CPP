@@ -142,7 +142,8 @@ uint8_t* md5_transform(struct md5_context* ctx, const void* data, uint32_t size)
     return ptr;
 }
 
-void md5_update(struct md5_context* ctx, const void* buffer, uint32_t buffer_size) {
+void md5_update(struct md5_context* ctx, const void* buffer, unsigned int buffer_size) { // :mad: buffer_size was uint32_t what led to problems
+
     uint32_t saved_low = ctx->count[0];
     uint32_t used;
     uint32_t free;
