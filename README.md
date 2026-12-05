@@ -141,6 +141,7 @@ https://www.youtube.com/watch?v=eVba98jsNVs
 - PLMPEG.HPP - MPEG1 (Video/Sound) Replay Single Header library https://github.com/phoboslab/pl_mpeg  
 - PSDIMAGE.HPP - simple PhotoShop PSD loader featuring layers  (PSD image loader by DrPetter)  
 - RANS.HPP - public domain Range Asymmetric Numeral System Compressor/Decompressor(Something like Huffman) by Ryg. https://github.com/rygorous/ryg_rans (may be patented by wrong persons)
+- REGEX.HPP - a tiny almost complete regular expression library https://github.com/ximtech/Regex
 - SA2.HPP - Surprise!Productions AdlibTracker 2.0 replayer. Tracker can be found here: https://www.pouet.net/prod.php?which=70029
 - SMATH.HPP - Some string math functions. Maybe not usable at all..
 - SMPLOBJL.HPP - a basic/tiny wavefront .OBJ/.MTL mesh loader  
