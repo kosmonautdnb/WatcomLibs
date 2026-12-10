@@ -1,5 +1,5 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include "matrix.hpp"
+#include "MATRIX.HPP"
 #include <math.h>
 
 Matrix &Matrix::zero() {

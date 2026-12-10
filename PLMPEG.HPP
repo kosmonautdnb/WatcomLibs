@@ -1,5 +1,5 @@
 // thanks to phoboslab.org, and for the playstation wipeout movie 
-#include "types.hpp" 
+#include "TYPES.HPP" 
 /*
 PL_MPEG - MPEG1 Video decoder, MP2 Audio decoder, MPEG-PS demuxer
 

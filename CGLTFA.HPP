@@ -1,13 +1,13 @@
 #ifndef __CGLTFA_HPP__
 #define __CGLTFA_HPP__
 
-#include "cgltf.hpp" // needs #define CGLTF_IMPLEMENTATION
-#include "array.hpp"
-#include "hashmap.hpp"
-#include "vector.hpp"
-#include "matrix.hpp"
-#include "quaternn.hpp"
-#include "string.hpp"
+#include "CGLTF.HPP" // needs #define CGLTF_IMPLEMENTATION
+#include "ARRAY.HPP"
+#include "HASHMAP.HPP"
+#include "VECTOR.HPP"
+#include "MATRIX.HPP"
+#include "QUATERNN.HPP"
+#include "STRING.HPP"
 
 // this is a tiny fast coded cgltf mesh loader and displayer, including skinning and animations
 

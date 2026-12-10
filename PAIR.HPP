@@ -1,8 +1,8 @@
 #ifndef __PAIR_HPP__                  
 #define __PAIR_HPP__
 
-#include "object.hpp"
-#include "string.hpp"
+#include "OBJECT.HPP"
+#include "STRING.HPP"
 
 template<class KEY, class VALUE>
 class KeyValue {

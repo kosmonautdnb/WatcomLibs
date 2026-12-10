@@ -1,4 +1,4 @@
-#include "types.hpp"
+#include "TYPES.HPP"
 #define STBI_NO_SIMD
 #define STBI_NO_THREAD_LOCALS
 #define MEMORYMANAGERBUGFIX

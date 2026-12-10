@@ -616,7 +616,7 @@ extern "C"
 //#include "miniz_common.h"
 #include <assert.h>
 //#include <stdint.h> // :mad:
-#include "types.hpp" // :mad:
+#include "TYPES.HPP" // :mad:
 #include <stdlib.h>
 #include <string.h>
 

@@ -467,7 +467,7 @@
 #define WATCOMC_11_SPRINTF
 #endif
 
-#include "imgui.h"
+#include "IMGUI.H"
 #include <ctype.h>      // toupper, isprint
 #include <math.h>       // sqrtf, fabsf, fmodf, powf, cosf, sinf, floorf, ceilf
 #include <stdio.h>      // vsnprintf, sscanf, printf
@@ -536,7 +536,7 @@ namespace IMGUI_STB_NAMESPACE
 #define STBRP_STATIC
 #define STB_RECT_PACK_IMPLEMENTATION
 #endif
-#include "stbrect.hpp"
+#include "STBRECT.HPP"
 
 #define STBTT_malloc(x,u)  ((void)(u), ImGui::MemAlloc(x))
 #define STBTT_free(x,u)    ((void)(u), ImGui::MemFree(x))
@@ -547,14 +547,14 @@ namespace IMGUI_STB_NAMESPACE
 #else
 #define STBTT_DEF extern
 #endif
-#include "stbttf.hpp"
+#include "STBTTF.HPP"
 
 #undef STB_TEXTEDIT_STRING
 #undef STB_TEXTEDIT_CHARTYPE
 #define STB_TEXTEDIT_STRING    ImGuiTextEditState
 #define STB_TEXTEDIT_CHARTYPE  ImWchar
 #define STB_TEXTEDIT_GETWIDTH_NEWLINE   -1.0f
-#include "stbtext.hpp"
+#include "STBTEXT.HPP"
 
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -7003,7 +7003,7 @@ namespace IMGUI_STB_NAMESPACE
 {
 #endif
 #define STB_TEXTEDIT_IMPLEMENTATION
-#include "stbtext.hpp"
+#include "STBTEXT.HPP"
 #ifdef IMGUI_STB_NAMESPACE
 }
 #endif

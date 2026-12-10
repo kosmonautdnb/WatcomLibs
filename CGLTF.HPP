@@ -188,7 +188,7 @@ void paintMeshGLTF(cgltf_mesh *mesh) {
 
 #include <stddef.h>
 //#include <stdint.h> /* For uint8_t, uint32_t */
-#include "types.hpp" // :mad:    
+#include "TYPES.HPP" // :mad:    
 
 #ifdef x__cplusplus
 extern "C" {

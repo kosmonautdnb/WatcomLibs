@@ -1,10 +1,10 @@
 #ifndef __HASHMAP_HPP__
 #define __HASHMAP_HPP__
 
-#include "types.hpp"
-#include "object.hpp"
-#include "array.hpp"
-#include "pair.hpp"
+#include "TYPES.HPP"
+#include "OBJECT.HPP"
+#include "ARRAY.HPP"
+#include "PAIR.HPP"
 
 #define HashMap_ELEMENTCOUNT 509 // prime number
 

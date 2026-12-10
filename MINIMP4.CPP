@@ -5,7 +5,7 @@
 typedef size_t ssize_t;
 #endif
 typedef unsigned int ssize_t;
-#include "minimp4.hpp"
+#include "MINIMP4.HPP"
 #define ENABLE_AUDIO 0
 #if ENABLE_AUDIO
 #include <fdk-aac/aacenc_lib.h>

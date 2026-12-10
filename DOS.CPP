@@ -1,7 +1,7 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include "types.hpp"
+#include "TYPES.HPP"
 #include <direct.h>
-#include "dos.hpp"
+#include "DOS.HPP"
 #include <stdio.h>
 #include <io.h>
 #include <string.h>

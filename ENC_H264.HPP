@@ -11,12 +11,12 @@
 
 /* :mad: simple example
 #define MINIH264_IMPLEMENTATION
-#include "enc_h264.hpp"
+#include "ENC_H264.HPP"
 #include <stdlib.h>
 
 #define FRAMERATE 25.0
 #include <math.h>
-#include "gl.h"
+#include "GL.H"
 
 class H264Writer {
 public:
@@ -456,7 +456,7 @@ void H264E_set_vbv_state(
 #include <assert.h>
 #include <stddef.h>
 //#include <stdint.h> :mad:
-#include "types.hpp" // :mad:
+#include "TYPES.HPP" // :mad:
 #include <stdio.h>
 #include <string.h>
 

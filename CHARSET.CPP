@@ -1,6 +1,6 @@
 #include "GL.H"
-#include "types.hpp"
-#include "charset.hpp"
+#include "TYPES.HPP"
+#include "CHARSET.HPP"
 #include <stdlib.h>
 #include <math.h>
 

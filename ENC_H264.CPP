@@ -5,7 +5,7 @@
 #include <math.h>
 #define MINIH264_IMPLEMENTATION
 //#define MINIH264_ONLY_SIMD
-#include "enc_h264.hpp"
+#include "ENC_H264.HPP"
 
 #define DEFAULT_GOP 20
 #define DEFAULT_QP 33

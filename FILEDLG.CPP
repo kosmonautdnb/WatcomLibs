@@ -3,12 +3,12 @@
 #include "TYPES.HPP"
 
 #ifndef NOT_DOS
-#include "imguigl.hpp"
-#include "gl.h"
+#include "IMGUIGL.HPP"
+#include "GL.H"
 #define FDWIDTH 400
 #define FDHEIGHT 434
 #define FDXTAB 100
-#include "hashmap.hpp"
+#include "HASHMAP.HPP"
 #define spHashMap HashMap
 #define spHas(__s__,__v__) has(__v__)
 #else
@@ -21,7 +21,7 @@
 #define spHas(__s__,__v__) find(__v__)!=(__s__).end()
 #endif
 
-#include "filedlg.hpp"
+#include "FILEDLG.HPP"
 
 extern int glFrameBufferWidth;
 extern int glFrameBufferHeight;

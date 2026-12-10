@@ -1,5 +1,5 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include "string.hpp"
+#include "STRING.HPP"
 
 uint32_t String::hash() const {
   uint32_t hash = 0;

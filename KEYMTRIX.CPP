@@ -1,4 +1,4 @@
-#include "keymtrix.hpp"
+#include "KEYMTRIX.HPP"
 #include <conio.h>
 #include <stdlib.h>
 #include <string.h>

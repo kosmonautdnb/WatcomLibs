@@ -43,14 +43,14 @@ static void recSetBiosCursor(int x, int y) {
 //--------------------------
 
 #define MINIH264_IMPLEMENTATION
-#include "enc_h264.hpp"
+#include "ENC_H264.HPP"
 #define MINIMP4_IMPLEMENTATION
-#include "minimp4.hpp"
+#include "MINIMP4.HPP"
 
 #include <stdlib.h>
 
 #include <math.h>
-#include "gl.h"
+#include "GL.H"
 
 class H264Writer {
 public:

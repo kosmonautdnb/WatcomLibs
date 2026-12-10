@@ -1,5 +1,5 @@
-#include "quaternn.hpp"
-#include "matrix.hpp"
+#include "QUATERNN.HPP"
+#include "MATRIX.HPP"
 #include <math.h>
 
 #ifndef PI

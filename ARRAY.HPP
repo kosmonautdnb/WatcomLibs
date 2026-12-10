@@ -2,7 +2,7 @@
 #define __ARRAY_HPP__
 
 #include <stdlib.h>
-#include "types.hpp"
+#include "TYPES.HPP"
 
 template<class T>
 class Array {

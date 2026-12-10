@@ -12,7 +12,7 @@
 #define STB_TILEMAP_EDITOR_IMPLEMENTATION
 void STBTE_DRAW_RECT(int,int,int,int,unsigned int);
 void STBTE_DRAW_TILE(int,int,unsigned short,int,float *);
-#include "stbtiled.hpp"
+#include "STBTILED.HPP"
 
 // No loading or saving of tilemap implemented in this file. Maybe implement a save (and/or load) key.
 

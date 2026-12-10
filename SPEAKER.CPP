@@ -1,4 +1,4 @@
-#include "speaker.hpp"
+#include "SPEAKER.HPP"
 #include <conio.h>
 #include <stdlib.h>
 #include <math.h>

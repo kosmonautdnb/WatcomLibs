@@ -1,7 +1,7 @@
 #ifndef __CHARSET_HPP__
 #define __CHARSET_HPP__
 
-#include "types.hpp"
+#include "TYPES.HPP"
 
 typedef struct Letter {
     int32_t letter, width, height, postAddX, postAddY, preAddX, preAddY;

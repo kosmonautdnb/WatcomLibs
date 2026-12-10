@@ -1,7 +1,7 @@
 #ifndef __OBJECT_HPP__
 #define __OBJECT_HPP__
 
-#include "types.hpp"
+#include "TYPES.HPP"
 
 class Object {
 public:

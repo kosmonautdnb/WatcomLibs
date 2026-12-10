@@ -1,6 +1,6 @@
-#include "gl.h"
-#include "ImGui.h"
-#include "ImGuiGl.hpp"
+#include "GL.H"
+#include "IMGUI.H"
+#include "IMGUIGL.HPP"
 #include <stdio.h> // for printf
 
 #define XRES 640

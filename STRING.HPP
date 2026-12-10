@@ -4,8 +4,8 @@
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include "types.hpp"
-#include "object.hpp"
+#include "TYPES.HPP"
+#include "OBJECT.HPP"
 
 class String : public Object {
 public:

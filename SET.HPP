@@ -1,8 +1,8 @@
 #ifndef __SET_HPP__
 #define __SET_HPP__
 
-#include "types.hpp"
-#include "object.hpp"
+#include "TYPES.HPP"
+#include "OBJECT.HPP"
 
 #define Set_ELEMENTCOUNT 509 // prime number
 

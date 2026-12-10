@@ -1,8 +1,8 @@
 #ifndef __FILEDLG_HPP
 #define __FILEDLG_HPP
 
-#include "array.hpp"
-#include "dos.hpp"
+#include "ARRAY.HPP"
+#include "DOS.HPP"
 
 typedef void(*FileCallback)(const char *);
 

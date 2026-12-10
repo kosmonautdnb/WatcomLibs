@@ -1,7 +1,7 @@
 #ifndef __IMGUIGL_HPP__
 #define __IMGUIGL_HPP__
 
-#include "imgui.h"
+#include "IMGUI.H"
 
 extern double mouseX, mouseY;
 extern double mouseDeltaX, mouseDeltaY;

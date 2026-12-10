@@ -1,7 +1,7 @@
-#include "sprteobj.hpp"
-#include "gl.h"
-#include "vector.hpp"
-#include "matrix.hpp"
+#include "SPRTEOBJ.HPP"
+#include "GL.H"
+#include "VECTOR.HPP"
+#include "MATRIX.HPP"
 
 void createSpriteObjectFrameBuffer(SpriteObject *sp, int w, int h) {
   sp->width = w;

@@ -1,4 +1,4 @@
-#include "types.hpp"
+#include "TYPES.HPP"
 #define _CRT_SECURE_NO_WARNINGS
 
 extern double imgWritePNGGamma; // added by :mad:

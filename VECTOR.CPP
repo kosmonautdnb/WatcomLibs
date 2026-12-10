@@ -1,7 +1,7 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include "vector.hpp"
-#include "matrix.hpp"
-#include "types.hpp"
+#include "VECTOR.HPP"
+#include "MATRIX.HPP"
+#include "TYPES.HPP"
 #include <math.h>
 
 #ifndef PI

@@ -1,6 +1,6 @@
-#include "cgltfa.hpp"
-#include "gl.h"
-#include "image.hpp"
+#include "CGLTFA.HPP"
+#include "GL.H"
+#include "IMAGE.HPP"
 
 void GLTFA_Mesh::buildBoundingBox() {
   bool first = true;

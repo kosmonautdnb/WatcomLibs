@@ -2,9 +2,9 @@
 #ifndef __QUATERNION_HPP__
 #define __QUATERNION_HPP__
 
-#include "object.hpp"
-#include "string.hpp"
-#include "vector.hpp"
+#include "OBJECT.HPP"
+#include "STRING.HPP"
+#include "VECTOR.HPP"
 
 class Matrix;
 

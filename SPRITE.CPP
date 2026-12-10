@@ -1,7 +1,7 @@
-#include "sprite.hpp"
-#include "gl.h"
-#include "vector.hpp"
-#include "matrix.hpp"
+#include "SPRITE.HPP"
+#include "GL.H"
+#include "VECTOR.HPP"
+#include "MATRIX.HPP"
 #include <math.h>
 
 double spritePixelCenterX = 0.5;  // currently is different to glSpritePixelCenterX

@@ -1,6 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include "object.hpp"
-#include "string.hpp"
+#include "OBJECT.HPP"
+#include "STRING.HPP"
 
 uint32_t getHash(const Object &v) {
   return v.hash();

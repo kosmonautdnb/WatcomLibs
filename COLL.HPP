@@ -1,9 +1,9 @@
 #ifndef __COLL_HPP__
 #define __COLL_HPP__
 
-#include "vector.hpp"
-#include "matrix.hpp"
-#include "quaternn.hpp"
+#include "VECTOR.HPP"
+#include "MATRIX.HPP"
+#include "QUATERNN.HPP"
 #include <math.h>
 
 //---

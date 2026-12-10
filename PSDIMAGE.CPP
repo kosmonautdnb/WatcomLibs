@@ -1,4 +1,4 @@
-#include "psdimage.hpp"
+#include "PSDIMAGE.HPP"
 
 #include <string.h>
 

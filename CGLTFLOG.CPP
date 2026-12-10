@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <math.h>
 #define CGLTF_IMPLEMENTATION
-#include "cgltf.hpp"
+#include "CGLTF.HPP"
 
 cgltf_data *loadGLTF(const char *fileName) { // glt/glb
   cgltf_options options;

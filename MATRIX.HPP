@@ -1,8 +1,8 @@
 #ifndef __MATRIX_HPP__
 #define __MATRIX_HPP__
 
-#include "vector.hpp"
-#include "object.hpp"
+#include "VECTOR.HPP"
+#include "OBJECT.HPP"
 
 class Matrix : public Object {
 public:

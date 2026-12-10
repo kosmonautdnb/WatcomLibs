@@ -37,7 +37,7 @@ extern "C" {
 #include <stdlib.h>
 //#include <stdbool.h>
 //#include <stdint.h>
-#include "types.hpp"
+#include "TYPES.HPP"
 
 #define json_containerOf( ptr, type, member ) \
     ((type*)( (char*)ptr - offsetof( type, member ) ))

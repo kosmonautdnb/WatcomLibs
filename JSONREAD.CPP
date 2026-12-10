@@ -28,7 +28,7 @@
 
 #include <string.h>
 #include <ctype.h>
-#include "jsonread.hpp"
+#include "JSONREAD.HPP"
 
 /** Structure to handle a heap of JSON properties. */
 typedef struct jsonStaticPool_s {

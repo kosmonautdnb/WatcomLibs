@@ -1,11 +1,11 @@
 #ifndef __IMAGE_HPP__
 #define __IMAGE_HPP__
 
-#include "types.hpp"
+#include "TYPES.HPP"
 
-#include "stbimgwr.hpp"
-#include "stbimage.hpp"
-#include "stbimgrs.hpp"
+#include "STBIMGWR.HPP"
+#include "STBIMAGE.HPP"
+#include "STBIMGRS.HPP"
 
 class RGBAImage {
 public:

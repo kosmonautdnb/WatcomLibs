@@ -1,5 +1,5 @@
-#include "gl.h"
-#include "imguigl.hpp"
+#include "GL.H"
+#include "IMGUIGL.HPP"
 
 #ifdef __WATCOMC__
 #include <i86.h>

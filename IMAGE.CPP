@@ -1,12 +1,12 @@
-#include "image.hpp"
+#include "IMAGE.HPP"
 
 #define STB_IMAGE_WRITE_IMPLEMENTATION
-#include "stbimgwr.hpp"
+#include "STBIMGWR.HPP"
 #define STB_IMAGE_IMPLEMENTATION
 #define STBI_NO_SIMD
-#include "stbimage.hpp"
+#include "STBIMAGE.HPP"
 #define STB_IMAGE_RESIZE_IMPLEMENTATION
-#include "stbimgrs.hpp"
+#include "STBIMGRS.HPP"
 
 
 RGBAImage RGBAImage::fromFile(const char *fileName) {

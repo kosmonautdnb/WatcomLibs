@@ -25,7 +25,7 @@
 #define snprintfvv(__dest__, __remLen__, __fmt__, __value__) sprintf(__dest__,__fmt__,__value__)
 
 #include <stddef.h> // For NULL
-#include "jsonwrt.hpp"
+#include "JSONWRT.HPP"
 
 /** Add a character at the end of a string.
   * @param dest Pointer to the null character of the string

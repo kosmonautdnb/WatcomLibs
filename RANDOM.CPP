@@ -1,4 +1,4 @@
-#include "random.hpp"
+#include "RANDOM.HPP"
 #include <math.h>
 
 float rand2df(const float x, const float y) {

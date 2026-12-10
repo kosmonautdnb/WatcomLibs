@@ -23,7 +23,7 @@
  *
  */
 
-#include "genann.hpp"
+#include "GENANN.HPP"
 
 #include <assert.h>
 #include <errno.h>

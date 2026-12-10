@@ -1,8 +1,8 @@
 #ifndef __DOS_HPP__
 #define __DOS_HPP__
 
-#include "String.hpp"
-#include "Array.hpp"
+#include "STRING.HPP"
+#include "ARRAY.HPP"
 
   // get current working directory
 String getCWD();

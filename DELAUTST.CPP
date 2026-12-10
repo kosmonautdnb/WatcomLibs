@@ -2,7 +2,7 @@
 #include "OBJECT.CPP"
 #include "STRING.CPP"
 
-#include "glimpl.cpp"
+#include "GLIMPL.CPP"
 #include <stdio.h>
 
 double mouseX = 320, mouseY = 240;

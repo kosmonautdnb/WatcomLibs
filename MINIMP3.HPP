@@ -8,7 +8,7 @@
 */
 //#include <stdint.h> :mad:
 // :mad: seems not to work with WatcomC++11 loop optimization switch /ol
-#include "types.hpp"
+#include "TYPES.HPP"
 
 #define MINIMP3_MAX_SAMPLES_PER_FRAME (1152*2)
 

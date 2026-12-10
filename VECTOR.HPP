@@ -1,8 +1,8 @@
 #ifndef __VECTOR_HPP__
 #define __VECTOR_HPP__
 
-#include "object.hpp"
-#include "string.hpp"
+#include "OBJECT.HPP"
+#include "STRING.HPP"
 #include <stdlib.h>
 
 class Matrix;

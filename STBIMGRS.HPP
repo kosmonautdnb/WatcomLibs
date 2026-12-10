@@ -1,4 +1,4 @@
-#include "types.hpp"
+#include "TYPES.HPP"
 /* stb_image_resize2 - v2.13 - public domain image resizing
 
    by Jeff Roberts (v2) and Jorge L Rodriguez
