@@ -126,6 +126,7 @@ https://www.youtube.com/watch?v=eVba98jsNVs
 - JSONWRT.HPP - a json writer https://github.com/rafagafe/tiny-json  
 - KEYMTRX.HPP - direct access to the keyboard matrix (for WatcomC and DJGPP) 
 - MARCHING.HPP - Marching Cubes and Marching Tetraeders.
+- MD4C.HPP - A markdown .md parser (not renderer) https://github.com/mity/md4c
 - MD5.HPP - A public domain MD5 checksum generator https://github.com/galenguyer/md5
 - MINIMP3.HPP - A mp3 decoder  https://github.com/lieff/minimp3  
 - MINIMP4.HPP - A mp4 muxer/demuxer (e.g. for h264 movies) https://github.com/lieff/minimp4
